@@ -6,6 +6,8 @@ Golang could be installed from package management systems vendored with target O
 
 ## Contribution
 
+### How to contribute
+
 Contributions are available in the following ways:
 
 * [Creating issue/question/feature request](https://github.com/teran/eos-1v-tagger/issues/new)
@@ -13,6 +15,10 @@ Contributions are available in the following ways:
 
 Please note, all issues, commit messages, documentation is provided and handled in English.
 Translation to eos-1v-tagger and/or documentation is good option but requires time and maintanance so it looks rather the task for dedicated maintaners but one-time pull-request.
+
+### UI-related features
+
+Currently eos-1v-tagger is provided as CLI tool which could cause issues for some non-expirienced users so it looks like the good way to improve use expirience to provide some kind of graphic user interface (or WebUI or even Lightroom plug-in based on eos-1v-tagger). It's open topic for now and currently there're no specific plans for that.
 
 ## Build
 
