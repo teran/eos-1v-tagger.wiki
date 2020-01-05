@@ -11,6 +11,9 @@ Contributions are available in the following ways:
 * [Creating issue/question/feature request](https://github.com/teran/eos-1v-tagger/issues/new)
 * Creating pull request via GitHub native procedure
 
+Please note, all issues, commit messages, documentation is provided and handled in English.
+Translation to eos-1v-tagger and/or documentation is good option but requires time and maintanance so it looks rather the task for dedicated maintaners but one-time pull-request.
+
 ## Build
 
 To get a build from source code Golang native workflow could be used:
