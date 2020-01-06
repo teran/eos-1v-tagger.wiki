@@ -33,7 +33,7 @@ go build -o ./cmd/tagger/...
 eos-1v-tagger uses Golang native tests with [testify](https://github.com/stretchr/testify) framework.
 All tests should cover package functionallity. Test coverage is run manually at the moment to control test coverage status.
 
-Currently TravisCI is in use for master branch (to indicate master status) and pull requests status.
+Currently GitHub Workflows is in use for master branch (to indicate master status) and pull requests status.
 
 All releases (including pre-releases) are tested via tests and manually on real data however some issues could present in pre-releases.
 
