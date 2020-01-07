@@ -88,6 +88,7 @@ Mapping (`make`, `model`, `serial-number`, `timezone`) values allow to store per
 Any value could be overwritten by corresponding command line parameter.
 
 **NOTE:** Mapping values will be overwritten to a single static value to apply for each film and frame.
+
 **NOTE:** When specifying mapping value `0` will be used as default value if specific one is not defined.
 
 ### The workflow tagger is designed for
