@@ -8,37 +8,37 @@ This allows to set exposure, focal length, ISO, timestamp, and much more, even G
 ## Command line options
 
 ```text
-Usage: tagger [OPTIONS] file.csv
+Usage: eos-1v-tagger [OPTIONS] file.csv
 
 Options:
-    -copyright string
+  -copyright string
         copyright notice for images
-    -exiftool-binary string
+  -exiftool-binary string
         path to exiftool binary (default "exiftool")
-    -file-source string
+  -file-source value
         adds file source EXIF tag. Available options: 'Film Scanner', 'Reflection Print Scanner', 'Digital Camera'
-    -filename-pattern string
+  -filename-pattern string
         filename pattern for generate exiftool command. Available variables: frameNo, cameraID, filmID. More details are available in README. (default "FILM_${cameraID:02d}${filmID:03d}${frameNo:05d}.dng")
-    -geotag string
+  -geotag string
         GPS track log file to set location data, supported formats are the ones supported by exiftool. Please refer to exiftool docs for details.
-    -help
+  -help
         display help message
-    -make string
+  -make string
         Make tag value. NOTE: it will overwrite the value set by your film scanner software
-    -model string
+  -model string
         Model tag value. NOTE: it will overwrite the value set by your film scanner software
-    -serial-number string
+  -serial-number string
         SerialNumber tag value. NOTE: it will overwrite the value set by your film scanner software
-    -set-digitized
+  -set-digitized
         set DateTimeDigitized from CreateDate field
-    -timestamp-format string
-        the timestamp format in the locale your're using on the system with ES-E1 software. Allowed values: 'US', 'EU' (default "US")
-    -timezone string
-        location or timezone name used while setting time on EOS 1V, will be used for proper scans timestamping (example: 'Europe/Moscow') (default "UTC")
-    -version
+  -timestamp-format value
+        the timestamp format in the locale your're using on the system with ES-E1 software. Allowed values: 'US', 'EU'
+  -timezone string
+        location or timezone name used while setting time on EOS 1V, will be used for proper scans timestamping (example: 'Europe/Moscow'; default: 'UTC')
+  -version
         show program version
 
-Version: 0.1-alpha.24, build with go1.13.5 at 2020-01-05T18:17:09+03:00
+Version: 0.1-alpha.25, build with go1.13.5 at 2020-01-07T07:08:47+03:00
 ```
 
 So you could try to do the following:
@@ -59,6 +59,36 @@ The tags list generated with exiftool depends on the data present in CSV.
 Then you could check carefuly the data provided and run these command to apply EXIF metadata.
 
 *Please note:* you need to have [exiftool](https://www.sno.phy.queensu.ca/~phil/exiftool/) installed on your system.
+
+## Configuration file
+
+In some cases it's much more convinient to have some mapping for camera ID and some metadata like timezone used on camera, it's serial number, etc. For such cases eos-1v-tagger supports configuration file reading at `${HOMEDIR}/.tagger/config.yaml`.
+
+The format is the following:
+
+```yaml
+---
+copyright: "Copyright © 2020"
+exiftool-binary: "/usr/local/bin/exiftool"
+filename-pattern: "FILM_${cameraID:02d}${filmID:03d}${frameNo:05d}.dng"
+file-source: "Film Scanner"
+make:
+    0: "Kodak"
+model:
+    0: "Canon EOS 1V"
+serial-number:
+    1: "XXXYYYZZZ"
+set-digitized: true
+timestamp-format: "US"
+timezone:
+    0: "Europe/Moscow"
+```
+
+Mapping (`make`, `model`, `serial-number`, `timezone`) values allow to store persistently settings for amount of cameras identified by their Camera ID.
+Any value could be overwritten by corresponding command line parameter.
+
+**NOTE:** Mapping values will be overwritten to a single static value to apply for each film and frame.
+**NOTE:** When specifying mapping value `0` will be used as default value if specific one is not defined.
 
 ### The workflow tagger is designed for
 
