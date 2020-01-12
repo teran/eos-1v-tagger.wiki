@@ -87,9 +87,9 @@ timezone:
 Mapping (`make`, `model`, `serial-number`, `timezone`) values allow to store persistently settings for amount of cameras identified by their Camera ID.
 Any value could be overwritten by corresponding command line parameter.
 
-**NOTE:** Mapping values will be overwritten to a single static value to apply for each film and frame.
-
 **NOTE:** When specifying mapping value `0` will be used as default value if specific one is not defined.
+
+**NOTE:** Setting flag will overwrite mapping to a single value. Technically it will overwrite mapping defined in configuration file to the one containing a single value with `0` key(which stands for default value). For example: configuration file contains `serial-number: {1: "XXXYYYZZZ"}`, setting `-serial-number TEST_SERIAL` will produce the following configuration: `serial-number: {0: "TEST_SERIAL"}`.
 
 ### The workflow tagger is designed for
 
