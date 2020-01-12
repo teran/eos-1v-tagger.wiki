@@ -18,7 +18,7 @@ Translation to eos-1v-tagger and/or documentation is good option but requires ti
 
 ### UI-related features
 
-Currently eos-1v-tagger is provided as CLI tool which could cause issues for some non-experienced users so it looks like the good way to improve use expirience to provide some kind of graphic user interface (or WebUI or even Lightroom plug-in based on eos-1v-tagger). It's open topic for now and currently there're no specific plans for that.
+Currently eos-1v-tagger is provided as CLI tool which could cause issues for some non-experienced users so it looks like the good way to improve UX by providing some kind of graphic user interface (or WebUI or even Lightroom plug-in based on eos-1v-tagger). It's open topic for now and currently there're no specific plans for that.
 
 ## Build
 
