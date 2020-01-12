@@ -2,7 +2,7 @@
 
 eos-1v-tagger is written in [Golang](https://golang.org) and uses [Go Modules](https://blog.golang.org/using-go-modules) for dependency management so it requires Golang v 1.11+ to build within genuine workflow.
 
-Golang could be installed from package management systems vendored with target OS or via right from [Golang website](https://golang.org/doc/install).
+Golang could be installed from package management systems vendored with target OS or right from [Golang website](https://golang.org/doc/install).
 
 ## Contribution
 
