@@ -2,7 +2,7 @@
 
 ## Intro
 
-There's a huge amount of raster graphics formats, so huge sometimes it's not so obvious which one to choose. Here I will provide some key features for some popular formats and will try to compare the in the perspective of photo archival storage explaining why it works so in short.
+There's a huge amount of raster graphics formats, so huge sometimes it's not so obvious which one to choose. Here I will provide some key features for some popular formats and will try to compare them in the perspective of photo archival storage explaining why it works so in short.
 
 ## Disclaimer
 
@@ -10,7 +10,7 @@ This comparison is a quick overview for key features (but all of them for all of
 
 ## JPEG
 
-JPEG provides a good way of storing lossy-compressed (i.e. **with** data loss). It's "good" because it's lightweight and widely used, so supported by almost any device including some hardware video players, really old mobile phones, etc.
+JPEG provides a good way of storing lossy-compressed (i.e. **with** data loss) graphics. It's "good" because it's lightweight and widely used, so supported by almost any device including some hardware video players, really old mobile phones, etc.
 
 Pros:
 
