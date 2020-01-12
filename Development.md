@@ -25,7 +25,7 @@ Currently eos-1v-tagger is provided as CLI tool which could cause issues for som
 To get a build from source code Golang native workflow could be used:
 
 ```shell
-go build -o ./cmd/tagger/...
+go build ./cmd/tagger/...
 ```
 
 ## Tests
@@ -40,12 +40,12 @@ All releases (including pre-releases) are tested via tests and manually on real 
 ## Cross-compilation
 
 Golang uses environment variables `GOOS` and `GOARCH` to specify the target OS and architecture while cross-compilation is in use.
-The full list of their values and notes about crosscompilation is present in [Golang documentation](https://golang.org/doc/install/source#environment).
+The full list of their values and notes about crosscompilation are present in [Golang documentation](https://golang.org/doc/install/source#environment).
 
 Example:
 
 ```shell
-GOOS=windows GOARCH=386 go build -o ./cmd/tagger/...
+GOOS=windows GOARCH=386 go build ./cmd/tagger/...
 ```
 
 ## Release procedure
